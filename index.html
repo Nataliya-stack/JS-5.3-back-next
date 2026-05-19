@@ -3,103 +3,105 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">      
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+   <style>
+    @import url('https://googleapis.com');
+    
+    body {
+        background-color: #0f172a; 
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: flex-start; 
+        justify-content: center;
+    }
+
+    #container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+        width: 100%;
+        padding:10px 20px 20px 20px; 
+        box-sizing: border-box;
+    }
+
+    .controls {
+        display: flex;
+        width: 100%;
+        gap: 15px;
+    }
+
+    .btn {
+        background-color: #1e293b; 
+        color: #f8fafc;
+        font-family: "Lobster", sans-serif;
+        font-size: 24px;
+        border: none;
+        flex: 1;
+        padding: 12px 0;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background-color 0.2s, color 0.2s;
+    }
+
+    .btn:hover {
+        background-color: #334155;
+        color: #38bdf8;
+    }
+
+    #picture {
+        width: 100%;
+        max-width: 100%;
+        height: auto; 
+        border-radius: 8px;
+        object-fit: contain;
+        box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+    }
+
+    @media (min-width: 768px) {
         body {
-            background-color: #0f172a; 
-            margin: 0;
-            padding: 0;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            overflow: hidden; 
+            align-items: center; 
         }
 
         #container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 15px;
+            flex-direction: row;
+            justify-content: center; 
+            height: 100vh; 
             width: 100%;
-            padding: 20px;
-            box-sizing: border-box;
+            padding: 0;
+            gap: 0;
         }
 
         .controls {
-            display: flex;
-            width: 100%;
-            gap: 15px;
+            display: contents; 
         }
 
         .btn {
+            height: 100vh; 
+            width: 100px;
+            flex: none;
+            font-size: 32px;
+            border-radius: 0; 
             background-color: #1e293b; 
-            color: #f8fafc;
-            font-family: "Lobster", sans-serif;
-            font-size: 24px;
-            border: none;
-            flex: 1;
-            padding: 12px 0;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: background-color 0.2s, color 0.2s;
         }
 
         .btn:hover {
             background-color: #334155;
-            color: #38bdf8;
         }
 
         #picture {
-            width: 100%;
-            max-width: 100%;
-            height: auto;
-            border-radius: 8px;
-            object-fit: contain;
-            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+            height: 100vh; 
+            width: auto; 
+            max-width: calc(100% - 200px); 
+            border-radius: 0; 
+            object-fit: cover; 
+            box-shadow: none;
         }
-
-        @media (min-width: 768px) {
-            body {
-                overflow: hidden; 
-            }
-
-            #container {
-                flex-direction: row;
-                justify-content: center; 
-                height: 100vh; 
-                width: 100%;
-                padding: 0;
-                gap: 0;
-            }
-
-            .controls {
-                display: contents; 
-            }
-
-            .btn {
-                height: 100vh; 
-                width: 100px;
-                flex: none;
-                font-size: 32px;
-                border-radius: 0; 
-                background-color: #1e293b; 
-            }
-
-            .btn:hover {
-                background-color: #334155;
-            }
-
-            #picture {
-                height: 100vh; 
-                width: auto; 
-                max-width: calc(100% - 200px); 
-                border-radius: 0; 
-                object-fit: cover; 
-                box-shadow: none;
-            }
     }
-    </style>
+</style>
     <title>JS - 5.3</title>
 </head>
 <body>
